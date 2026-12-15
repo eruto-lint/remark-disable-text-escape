@@ -128,7 +128,7 @@ Use this plugin only when you control the final output and do not expect round-t
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/erutobusiness/remark-disable-text-escape.git
+    git clone https://github.com/eruto-lint/remark-disable-text-escape.git
     cd remark-disable-text-escape
     ```
 2.  Install dependencies:
